@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "490244934636",
+    "project_id": "ejemplologin-2da00",
+    "storage_bucket": "ejemplologin-2da00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:490244934636:android:6569df993aed1f5e5b8ec9",
+        "android_client_info": {
+          "package_name": "figueroa.rene.practicaatenticacionfigueroar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJfypaaJHpAo0OCCTm8-S6PzoNK9SSSCI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
