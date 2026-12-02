@@ -35,7 +35,7 @@ import figueroa.rene.practicaatenticacionfigueroar.ui.theme.UnselectedField
 import figueroa.rene.practicaatenticacionfigueroar.R.drawable.ic_back_24
 
 @Composable
-fun LoginScreen(auth: FirebaseAuth) {
+fun LoginScreen(auth: FirebaseAuth,navigateToHome:() -> Unit) {
     var email by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }
 
@@ -83,6 +83,7 @@ fun LoginScreen(auth: FirebaseAuth) {
         Button(onClick = {
             auth.signInWithEmailAndPassword(email, password).addOnCompleteListener{ task ->
                 if(task.isSuccessful){
+                    navigateToHome()
                     Log.i("aris", "LOGIN OK")
                 }else{
                     Log.i("aris", "LOGIN KO")
